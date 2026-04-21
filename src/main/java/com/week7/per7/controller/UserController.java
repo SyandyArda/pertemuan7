@@ -42,6 +42,6 @@ public class UserController {
     @PutMapping("/{id}")
     public String updateUser(@PathVariable String id, @RequestBody User request){
         userService.updateUser(id, request);
-        return "user berhasil dihapus";
+        return "user berhasil diupdate";
     }
 }
